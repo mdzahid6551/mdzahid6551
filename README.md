@@ -7,8 +7,8 @@
 
 <div align="center">
 
-<!-- Animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Md%20Zahid&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analytics%20%7C%20Python%20%7C%20SQL%20%7C%20Excel%20%7C%20Power%20BI&descSize=17&descAlignY=60" alt="Md Zahid profile header" />
+<!-- Custom Data Analytics Banner -->
+<img src="github-banner.png" width="100%" alt="Md Zahid - Data Analytics Banner" />
 
 <a href="https://readme-typing-svg.herokuapp.com">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1100&color=36BCF7&center=true&vCenter=true&width=760&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Turning+data+into+clear%2C+useful+insights" alt="Animated typing introduction" />
